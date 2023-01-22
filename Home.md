@@ -1,4 +1,4 @@
-### **Judul Project**
+### **Mini Project**
 
 ### **Deskripsi Project**
 
